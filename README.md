@@ -2,8 +2,8 @@
 
 M.S. Artificial Intelligence candidate at Oregon State University, expected June 2027,
 with a B.S. in Applied Computer Science, AI focus. I build machine learning systems and
-research software, mostly on language-model agents and reinforcement learning, and I am
-applying to PhD programs in multi-agent language models.
+research software, mostly on large language models, agents and reinforcement learning,
+and I am applying to PhD programs in LLM research.
 
 - Portfolio: https://ancorro.github.io
 - LinkedIn: https://linkedin.com/in/stevencm
