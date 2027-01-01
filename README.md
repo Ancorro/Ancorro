@@ -1,4 +1,4 @@
-# Steven Cleasby-Mayeda
+# Steve Cleasby-Mayeda
 
 M.S. Artificial Intelligence candidate at Oregon State University, expected June 2027,
 with a B.S. in Applied Computer Science, AI focus. I build machine learning systems and
