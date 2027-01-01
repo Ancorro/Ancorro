@@ -6,6 +6,7 @@ research software, mostly on large language models, agents and reinforcement lea
 and I am applying to PhD programs in LLM research.
 
 - Portfolio: https://steven.cloud.run
+- Elk Rock AI: https://www.elkrockai.com
 - LinkedIn: https://linkedin.com/in/stevencm
 - Personal email: steven.cleasby.mayeda@gmail.com
 - University email: cleasbys@oregonstate.edu
